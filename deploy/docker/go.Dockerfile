@@ -4,7 +4,7 @@
 #   docker build -f deploy/docker/go.Dockerfile -t audittrail/server .
 # Base images are pinned by digest (THREAT_MODEL T13); Dependabot bumps them.
 
-FROM --platform=$BUILDPLATFORM golang:1.26.5-alpine@sha256:0178a641fbb4858c5f1b48e34bdaabe0350a330a1b1149aabd498d0699ff5fb2 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine@sha256:116c17d8c68fa18fe4d06e6701246279c4640780f2b45d91282fa33b3bc8e3b1 AS build
 WORKDIR /src
 # Cross-compile natively on the build host (no QEMU for multi-arch images).
 ARG TARGETOS=linux TARGETARCH=amd64
